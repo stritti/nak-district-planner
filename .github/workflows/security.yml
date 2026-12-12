@@ -136,7 +136,7 @@ jobs:
       # variables, so the secrets regexes would only match false positives.
       # .github/workflows is CI configuration, not deployment IaC.
       - name: Run KICS scan on IaC files
-        uses: checkmarx/kics-github-action@4a16c2130b02104dc2624c133d5224080e7cc49b # v2.2.1
+        uses: checkmarx/kics-github-action@5452991e26981bafd49ea1b871c116e49b27fdb7 # v2.2.3
         with:
           path: .
           exclude_paths: ".github/**"
