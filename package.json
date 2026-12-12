@@ -10,9 +10,9 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@stritti/vitepress-plugin-openspec": "^0.9.0",
+    "@stritti/vitepress-plugin-openspec": "^0.10.0",
     "vitepress": "^1.6.3",
-    "vue": "^3.5.46",
+    "vue": "^3.5.47",
     "vitepress-plugin-mermaid-diagram": "0.3.2"
   },
   "overrides": {
