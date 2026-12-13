@@ -20,11 +20,11 @@ dependencies = [
     "pydantic-settings>=2.16.4",
     "PyJWT[crypto]>=2.14.0",
     "httpx>=0.29.0",
-    "authlib>=1.9.10",
-    "icalendar>=7.3.2",
+    "authlib>=1.9.11",
+    "icalendar>=7.3.3",
     "joserfc>=1.8.0",
     "mako>=1.4.3",
-    "cryptography>=51.0.0",
+    "cryptography>=51.0.1",
     "defusedxml>=0.7",
     "opentelemetry-sdk>=1.46.1",
     "opentelemetry-exporter-otlp-proto-http>=1.45.3",
@@ -36,7 +36,7 @@ dependencies = [
     "requests>=2.33.1",
     "tenacity>=9.2.1",
     "starlette>=1.10.0",
-    "recurring-ical-events>=3.8.2",
+    "recurring-ical-events>=3.10.3",
     "python-dateutil>=2.8.1",
 ]
 
