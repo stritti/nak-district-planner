@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@pinia/testing": "^2.0",
-    "@playwright/test": "^1.65",
+    "@playwright/test": "^1.66",
     "@tailwindcss/vite": "^4.3.5",
     "@vitejs/plugin-vue": "^6.1",
     "@vitest/coverage-v8": "^5.1.2",
