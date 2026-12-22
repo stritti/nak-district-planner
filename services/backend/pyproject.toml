@@ -7,8 +7,8 @@ name = "nak-district-planner-backend"
 version = "1.6.0"
 requires-python = ">=3.14"
 dependencies = [
-    "fastapi>=0.166.0",
-    "starlette>=1.10.0",
+    "fastapi>=0.168.3",
+    "starlette>=1.11.2",
     "uvicorn[standard]>=0.58.0",
     "sqlalchemy[asyncio]>=2.1.10",
     "asyncpg>=0.32.0",
@@ -35,7 +35,7 @@ dependencies = [
     "valkey>=6.2.0",
     "requests>=2.33.1",
     "tenacity>=9.2.1",
-    "starlette>=1.10.0",
+    "starlette>=1.11.2",
     "recurring-ical-events>=3.10.3",
     "python-dateutil>=2.8.1",
 ]
